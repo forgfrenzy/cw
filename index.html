@@ -91,7 +91,7 @@ function analyze(g){
   return{nums:nums,A:A,D:D,map:map,R:R,C:C}
 }
 /* ---------- db ---------- */
-var PASS='changeme'; /* <-- change this designer passcode */
+var PASS='yzisdaddy';
 var DATA=[];try{DATA=JSON.parse(document.getElementById('pz').textContent)||[]}catch(e){}
 function sortP(){puzzles.sort(function(a,b){return(b.updated||0)-(a.updated||0)})}
 function ownerList(){try{var x=localStorage.getItem('cw-pz');if(x)return JSON.parse(x)}catch(e){}return DATA.slice()}
